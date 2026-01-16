@@ -10,7 +10,7 @@ management:
 spring:
   cloud:
     consul:
-      host: 192.168.10.160
+      host: localhost
       port: 8500
       discovery:
         service-name: ${spring.application.name}
@@ -18,9 +18,9 @@ spring:
   datasource:
     type: com.zaxxer.hikari.HikariDataSource
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url:  jdbc:mysql://192.168.10.211:13306/dataintegration?useUnicode=true&characterEncoding=utf-8&useSSL=false
-    username: stelladp
-    password: 123456
+    url: jdbc:mysql://localhost:3306/dataintegration?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC
+    username: root
+    password: bethebest12
     hikari:
       minimum-idle: 1
       maximum-pool-size: 10
@@ -32,8 +32,8 @@ spring:
     time-zone: GMT+8
     date-format: yyyy-MM-dd HH:mm:ss
   redis:
-    host: 192.168.10.211
-    port: 39121
+    host: localhost
+    port: 6379
     password:
     lettuce:
       shutdown-timeout: 100

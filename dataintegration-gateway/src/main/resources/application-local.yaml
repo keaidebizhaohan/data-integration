@@ -9,7 +9,7 @@ spring:
     date-format: yyyy-MM-dd HH:mm:ss
   cloud:
     consul:
-      host: 192.168.10.160
+      host: localhost
       port: 8500
       discovery:
         service-name: ${spring.application.name}
@@ -242,8 +242,8 @@ spring:
             #exposed-headers:
 
   redis:
-    host: 192.168.10.211
-    port: 39121
+    host: localhost
+    port: 6379
     password:
     lettuce:
       shutdown-timeout: 100 # 关闭超时时间
